@@ -16,11 +16,11 @@ https://help.github.com/en/articles/adding-an-existing-project-to-github-using-t
 
 **$ git add .**
 
-**git add -A** #stages all changes
+**( git add -A** #stages all changes
 
-**git add . ** #stages new files and modifications, without deletions
+**git add .** #stages new files and modifications, without deletions
 
-**git add -u** #stages modifications and deletions, without new files
+**git add -u** #stages modifications and deletions, without new files )
 
 **# Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'.**
 
